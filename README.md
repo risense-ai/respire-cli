@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **Archived and read-only.** Development for `risense-ai/respire-cli` has been consolidated into the [Respire monorepo](https://github.com/risense-ai/respire) under [`apps/cli/`](https://github.com/risense-ai/respire/tree/main/apps/cli).
+>
+> All new releases (`cli-v2.0.0` and later) are published from `risense-ai/respire`. Existing GitHub Releases and `model-bge-m3-ort-v1` assets in this repository remain intact for historical downloads.
+
+---
 # Respire CLI
 
 Command-line and terminal interfaces for Respire memory. The `rsrs` executable manages a separately installed Runtime and sends business requests over loopback RPC. The CLI does not embed Runtime, Core or model weights. Runtime owns encrypted storage, synchronization and inference; non-loopback Runtime binding is refused.
